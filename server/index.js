@@ -30,16 +30,33 @@ if (process.env.NODE_ENV !== 'production') {
 app.get('/health', (req, res) => {
   res.status(200).send('healthy');
 });
-
 // Database connection
+console.log('Attempting to connect to MongoDB...');
+console.log('MONGODB_URI:', process.env.MONGODB_URI ? 'Set' : 'Not set');
+
 mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/investintelligence', {
   useNewUrlParser: true,
   useUnifiedTopology: true,
-  serverSelectionTimeoutMS: 5000,
+  serverSelectionTimeoutMS: 10000,
   socketTimeoutMS: 45000,
 })
-.then(() => console.log('Connected to MongoDB'))
-.catch((err) => console.error('MongoDB connection error:', err));
+.then(() => {
+  console.log('✅ Connected to MongoDB successfully!');
+  console.log('Database:', mongoose.connection.db.databaseName);
+  console.log('Connection string used:', process.env.MONGODB_URI ? 'MongoDB Atlas' : 'Local MongoDB');
+})
+.catch((err) => {
+  console.error('❌ MongoDB connection error:', err.message);
+  console.error('Error code:', err.code);
+  console.error('Error name:', err.name);
+  if (err.code === 8000) {
+    console.error('Authentication failed. Check username and password.');
+  } else if (err.code === 18) {
+    console.error('Authentication failed. Check credentials.');
+  } else if (err.name === 'MongoNetworkError') {
+    console.error('Network error. Check if EC2 IP is whitelisted in MongoDB Atlas.');
+  }
+});
 
 // Contact form submission endpoint
 app.post('/api/contact', async (req, res) => {

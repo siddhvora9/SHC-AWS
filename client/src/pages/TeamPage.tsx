@@ -42,7 +42,7 @@ const seniorTeam = [
   {
     image: '/assets/Dr Narendra Mairpady.jpeg',
     name: 'Dr. Narendra M. Maripady',
-    position: 'Head of Advisors',
+    position: 'Advisors to Board',
     subtitle: 'Former Chairman & Managing Director, Indian Overseas Bank',
     bio: 'Dr. Narendra M. Maripady is a seasoned banking professional with over four decades of distinguished leadership in the Indian financial sector. As the former Chairman & Managing Director of Indian Overseas Bank, he was instrumental in steering the bank through critical phases of growth, transformation, and regulatory alignment. His leadership focused on financial inclusion, institutional strengthening, and operational efficiency. Beyond his stellar banking career, Dr. Maripady serves as an Independent Director and Board Advisor to several leading corporations, where he brings deep expertise in governance, risk management, and financial strategy. His board associations include Man Industries (India) Ltd., Ipca Laboratories Ltd., Kesar Enterprises Ltd., and Equippp Social Impact Technologies Ltd. Known for his ethical governance and strategic foresight, Dr. Maripady continues to play a vital role in shaping the future of Indian enterprise through boardroom leadership and advisory excellence.',
     linkedin: '#',
@@ -52,7 +52,7 @@ const seniorTeam = [
   {
     image: '/assets/CA Parimal Seth.jpeg',
     name: 'CA Parimal Sheth',
-    position: 'Senior Advisor',
+    position: 'Advisors to Board',
     subtitle: 'Investment Banker & Strategic Management Advisor',
     quote: 'A true Entrepreneur is a go-getter and not a fantast……set your goals, have conviction in your business model and the best will follow you.',
     bio: 'Mr. Parimal Sheth is a Chartered Accountant & an Investment Banker with more than 30 years of experience in Corporate Finance & Investment Banking having executed many mid & large ticket transactions in Private Equity, VC funding & Debt across sectors. He also have extensive knowledge in International Finance and Cross Border M&A having spearheaded many M&A transactions of various corporate across sectors. He is well-networked with large number of Corporates, Institutional Funds, PE\'s, VC\'s & Family offices on a pan-India level having created a strong eco-system of providing various Financial & Investment Banking services to them. He also assists corporates in making them IPO ready and list them on SME or Main Board platforms. He also mentors & invests in Startups and SME companies and provides Management and Strategic Inputs to Start-ups and Mid-sized corporates including arranging growth capital for them. Has been part of many start-up forums and Angel Networks. Being a seasoned professional, Parimal brings with him excellent networking skills best suited to the financial services sector. He was titled as one of the "100 Top Most Influential BFSI Leaders" for past 3 years by ET Now and the World BFSI Congress. He has also been awarded the "Most Talented Marketing Professional in the Financial Services Sector" by World Marketing Congress & CMO Asia. He has been a regular participant at various business forums viz; CII, ASSOCHAM, FICCI, IMC, JITO, IACC, JCAF, Gitanjali Express, etc. He has also been associated with premier Education colleges such as Durga Devi Saraf Institute of Management Studies, NMIMS, MET in Mumbai. An avid learner, Parimal is also a speaker at various platforms, Business Forums and Educational Institutes.',

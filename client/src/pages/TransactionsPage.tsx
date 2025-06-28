@@ -20,82 +20,82 @@ const TransactionsPage = () => {
   {
     category: 'equity',
     image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-    type: 'Series B Funding',
-    company: 'TechInnovate Solutions',
-    amount: '$12.5M',
-    description: 'Led Series B round for an AI-powered SaaS platform, enabling international expansion and product development.',
-    industry: 'AI & SaaS',
-    date: 'March 2023'
+    type: 'Series A Funding',
+    company: 'Fintech & SaaS',
+    amount: '$8.2M',
+    description: 'Secured equity funding for a fintech startup delivering seamless cross-border payment solutions to SMEs through a cloud-based SaaS platform.',
+    industry: 'Fintech & SaaS',
+    date: 'March 2024'
   },
   {
     category: 'ma',
     image: 'https://images.unsplash.com/photo-1579389083078-4e7018379f7e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
     type: 'M&A Advisory',
-    company: 'GreenMobility Acquisition',
-    amount: '$35M',
-    description: 'Advised on the strategic acquisition of an electric vehicle infrastructure company by a market leader.',
-    industry: 'Clean Energy',
-    date: 'November 2022'
+    company: 'Indian Cyber Security Company',
+    amount: '$50M',
+    description: 'Strategic acquisition of a niche Indian cybersecurity firm specializing in threat intelligence and endpoint security, enabling the buyer to enhance its enterprise-grade security offerings across APAC.',
+    industry: 'Cyber Security',
+    date: ''
   },
   {
     category: 'debt',
     image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
     type: 'Debt Syndication',
-    company: 'Metro Hospitality Group',
-    amount: '$18M',
-    description: 'Structured a debt package for a premium hospitality chain to fund expansion across three major cities.',
-    industry: 'Hospitality',
-    date: 'January 2023'
+    company: 'Steel Manufacturing Unit',
+    amount: '$5M',
+    description: 'Structured and syndicated working capital debt for a mid-sized steel manufacturer to expand production capacity and streamline raw material procurement.',
+    industry: 'Manufacturing',
+    date: ''
   },
   {
     category: 'equity',
     image: 'https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
     type: 'Pre-Series A',
-    company: 'HealthTech Innovations',
-    amount: '$4.5M',
-    description: 'Secured funding for a healthcare technology startup focused on remote patient monitoring solutions.',
-    industry: 'Healthcare',
-    date: 'May 2023'
+    company: 'Deeptech & Robotics',
+    amount: '$4.7M',
+    description: 'Raised funds to support the development and commercialization of AI-driven robotic systems for industrial automation.',
+    industry: 'Deeptech & Robotics',
+    date: 'January 2024'
   },
   {
     category: 'debt',
     image: 'https://images.unsplash.com/photo-1579621970795-87facc2f976d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-    type: 'Working Capital Financing',
-    company: 'Logistics Pro',
-    amount: '$7.2M',
+    type: 'Growth Capital Financing',
+    company: 'Logistics and Supply Chain',
+    amount: '$10M',
     description: 'Arranged working capital financing for a rapidly growing logistics company to support fleet expansion.',
     industry: 'Logistics',
-    date: 'April 2023'
+    date: ''
   },
   {
     category: 'ma',
     image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
     type: 'Cross-Border Acquisition',
-    company: 'EduTech Global',
-    amount: '$28M',
-    description: 'Facilitated the acquisition of a European online education platform by an Indian education technology leader.',
-    industry: 'Education',
-    date: 'February 2023'
+    company: 'Clinical Research Organization',
+    amount: '$15M',
+    description: 'Acquisition of a global CRO with a strong patient management platform, aimed at accelerating trial timelines and enhancing compliance in multi-country studies. This deal strengthens access to innovative trial protocols and improves patient-centric healthcare delivery.',
+    industry: 'Healthcare – Clinical Trials',
+    date: ''
   },
   {
     category: 'equity',
     image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
     type: 'Growth Equity',
-    company: 'AgriTech Solutions',
-    amount: '$15M',
-    description: 'Raised growth capital for an agricultural technology company revolutionizing farm management systems.',
-    industry: 'Agriculture',
-    date: 'June 2023'
+    company: 'Agritech',
+    amount: '$6.9M',
+    description: 'Growth capital raised for an agritech company innovating precision irrigation and crop monitoring tools for small and marginal farmers.',
+    industry: 'Agritech',
+    date: 'May 2024'
   },
   {
-    category: 'valuation',
-    image: 'https://images.unsplash.com/photo-1520695625556-c2a7bcd4f8a7?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-    type: 'Business Valuation',
-    company: 'Manufacturing Excellence',
-    amount: 'Confidential',
-    description: 'Conducted comprehensive business valuation for a family-owned manufacturing business preparing for succession planning.',
-    industry: 'Manufacturing',
-    date: 'July 2023'
+    category: 'equity',
+    image: 'https://images.unsplash.com/photo-1518186285589-2f7649de83e0?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    type: 'Series A',
+    company: 'AI & SaaS',
+    amount: '$9.3M',
+    description: 'Closed Series A funding round for a B2B AI-powered SaaS company optimizing customer retention through predictive analytics.',
+    industry: 'AI & SaaS',
+    date: 'February 2024'
   }
 ];
 
@@ -275,9 +275,8 @@ const TransactionsPage = () => {
               </Select>
             </div>
           </div>
-
-          {/* Live Deals Grid */}
-          <TransactionGrid transactions={filteredLiveDeals} />
+          {/* Live Deals Grid - Using LiveDealGrid instead of TransactionGrid */}
+          <LiveDealGrid transactions={filteredLiveDeals} />
         </div>
       </section>
 
@@ -344,6 +343,18 @@ interface Transaction {
   date: string;
 }
 
+// New interface for live deals (without image requirement)
+interface LiveDeal {
+  category: string;
+  type: string;
+  company: string;
+  amount: string;
+  description: string;
+  industry: string;
+  date: string;
+}
+
+// Original TransactionGrid for sample deals (with images)
 const TransactionGrid = ({ transactions }: { transactions: Transaction[] }) => {
   return (
     <motion.div 
@@ -378,6 +389,55 @@ const TransactionGrid = ({ transactions }: { transactions: Transaction[] }) => {
             <div className="flex justify-between items-center">
               <span className="text-sm text-gray-500">{transaction.industry}</span>
               <span className="text-sm text-gray-500">{transaction.date}</span>
+            </div>
+          </div>
+        </motion.div>
+      ))}
+    </motion.div>
+  );
+};
+
+// New LiveDealGrid component for live deals (without images)
+const LiveDealGrid = ({ transactions }: { transactions: LiveDeal[] }) => {
+  return (
+    <motion.div 
+      variants={staggerContainer}
+      initial="hidden"
+      whileInView="show"
+      viewport={{ once: true, amount: 0.25 }}
+      className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+    >
+      {transactions.map((deal: LiveDeal, index: number) => (
+        <motion.div
+          key={index}
+          variants={fadeIn('up', 'spring', index * 0.1, 0.75)}
+          className="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition duration-300"
+        >
+          {/* Header with deal type badge */}
+          <div className="bg-gradient-to-r from-primary to-secondary p-4">
+            <div className="flex justify-between items-center">
+              <span className="text-white font-medium text-sm">{deal.type}</span>
+              <span className="text-white font-bold text-lg">{deal.amount}</span>
+            </div>
+          </div>
+          
+          {/* Content */}
+          <div className="p-6">
+            <div className="mb-4">
+              <h3 className="font-playfair font-semibold text-xl text-primary mb-2">{deal.company}</h3>
+              <p className="text-gray-600 text-sm leading-relaxed">{deal.description}</p>
+            </div>
+            
+            <div className="flex justify-between items-center pt-4 border-t border-gray-100">
+              <div className="flex items-center space-x-2">
+                <span className="inline-block w-2 h-2 bg-secondary rounded-full"></span>
+                <span className="text-sm text-gray-600 font-medium">{deal.industry}</span>
+              </div>
+              {deal.date && (
+                <span className="text-sm text-gray-500 bg-gray-50 px-3 py-1 rounded-full">
+                  {deal.date}
+                </span>
+              )}
             </div>
           </div>
         </motion.div>

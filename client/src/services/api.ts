@@ -1,7 +1,5 @@
 // API configuration for different environments
-const API_BASE_URL = process.env.NODE_ENV === 'production' 
-  ? '/api'  // Use relative path for production - will be proxied by web server
-  : 'http://localhost:5000/api';
+const API_BASE_URL = 'http://13.218.64.17:5000/api';  // Always use relative path for production
 
 export const apiRequest = async (method: string, endpoint: string, data?: any) => {
   const url = `${API_BASE_URL}${endpoint}`;
@@ -39,7 +37,13 @@ export const authAPI = {
 // Deals API
 export const dealsAPI = {
   getAll: async () => {
-    return await apiRequest('GET', '/deals');
+        const response = await apiRequest('GET', '/deals');
+    // Handle paginated response structure
+    if (response && response.deals) {
+      return response.deals;
+    }
+    // Fallback for non-paginated response
+    return response || [];
   },
 
   getActive: async () => {
@@ -58,4 +62,4 @@ export const dealsAPI = {
   delete: async (id: string) => {
     return await apiRequest('DELETE', `/deals/${id}`);
   },
-}; 
+};
